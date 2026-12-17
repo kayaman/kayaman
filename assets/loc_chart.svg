@@ -138,7 +138,7 @@
   <line x1="28" y1="722" x2="932" y2="722"
         stroke="var(--border)" stroke-width="1"/>
   <text x="28" y="738" class="footer">
-    Generated 2026-12-15 · git diff-tree --numstat · non-forked, non-archived repos
+    Generated 2026-12-17 · git diff-tree --numstat · non-forked, non-archived repos
   </text>
   <text x="932" y="738" class="footer" text-anchor="end">
     github.com · auto-updated
